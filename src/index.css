@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "tailwindcss";
+
+:root {
+  /* Colores base */
+  --background: 15 23 42; /* slate-900 */
+  --primary: 30 41 59; /* slate-800 */
+  --accent: 192 132 252; /* purple-400 */
+}
+body {
+  background-color: rgb(var(--background));
+}
+
+/* Opcional: modo oscuro automático */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 15 23 42;
+    --primary: 30 41 59;
+    --accent: 192 132 252;
+  }
+}
